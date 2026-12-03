@@ -2,6 +2,10 @@
 
 Course search app for Vanderbilt University. Students can search and filter courses with fast, full-text search powered by RediSearch, and add them to their YES cart.
 
+![YES and Classdore search response times](benchmark-results/2026-12-03/latency.svg)
+
+Classdore averaged **6.93× faster responses** across 10 queries × 3 trials ([data and method](benchmark-results/2026-12-03/README.txt)); result sets differ.
+
 ## Tech Stack
 
 - **Framework:** Next.js 15 (App Router, Turbopack)
